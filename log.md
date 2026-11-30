@@ -199167,3 +199167,4 @@
 | 2026-11-30 14:37 | 17986-nb | Git | `work-employee` | `feat/SWPPCOR-3683_avaliacao-habilidades-lideranca` | feat: SWPPCOR-3683 - colunas da avaliação do líder em employee_skill |
 | 2026-11-30 14:43 | 17986-nb | Git | `work-profile` | `feat/SWPPCOR-3683_avaliacao-habilidades-lideranca` | feat: SWPPCOR-3683 - avaliação de habilidades pela liderança direta |
 | 2026-11-30 14:53 | 17986-nb | Git | `work-employee` | `feat/SWPPCOR-3683_avaliacao-habilidades-lideranca` | feat: SWPPCOR-3683 - o líder direto avalia as habilidades da pessoa |
+| 2026-11-30 15:07 | 17986-nb | Git | `work-employee` | `feat/SWPPCOR-3683_avaliacao-habilidades-lideranca` | feat: SWPPCOR-3683 - o líder direto avalia as habilidades do PDI |
