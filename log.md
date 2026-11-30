@@ -199164,3 +199164,4 @@
 | 2026-11-27 23:02 | 17986-nb | Git | `integ-profile` | `integration/SWPPCOR-3386_ajustes` | merge: integração local do !63 (sbx vence nos arquivos duplicados do !64) |
 | 2026-11-27 23:03 | 17986-nb | Git | `integ-profile` | `integration/SWPPCOR-3386_ajustes` | merge: integração local do !66 |
 | 2026-11-30 10:20 | 17986-nb | Git | `integ-profile` | `integration/SWPPCOR-3386_ajustes` | merge: sbx na integração local (sbx vence) |
+| 2026-11-30 14:37 | 17986-nb | Git | `work-employee` | `feat/SWPPCOR-3683_avaliacao-habilidades-lideranca` | feat: SWPPCOR-3683 - colunas da avaliação do líder em employee_skill |
