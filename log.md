@@ -199174,3 +199174,4 @@
 | 2026-12-01 14:12 | 17986-nb | Git | `work-employee` | `feat/SWPPCOR-3683_avaliacao-habilidades-lideranca` | merge: sbx na branch SWPPCOR-3683 |
 | 2026-12-03 10:21 | 17986-nb | Git | `work-profile` | `fix/SWPPCOR-3387_clique-gestor-sem-efeito` | fix: SWPPCOR-3387 - clique no gestor sem efeito, falha silenciosa da nota e bann |
 | 2026-12-03 14:06 | 17986-nb | Git | `fix-3423-profile` | `fix/SWPPCOR-3423_digitacao-formacao` | fix: SWPPCOR-3423 - digitar depressa na formação acadêmica não perde letras |
+| 2026-12-03 14:09 | 17986-nb | Git | `fix-2853-profile` | `fix/SWPPCOR-2853_email-ao-voltar` | fix: SWPPCOR-2853 - voltar da ficha mantém o e-mail da busca no campo |
