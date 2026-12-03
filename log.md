@@ -199172,3 +199172,4 @@
 | 2026-11-30 23:52 | 17986-nb | Git | `work-employee` | `feat/SWPPCOR-3683_avaliacao-habilidades-lideranca` | style: SWPPCOR-3683 - formata TmPeopleServiceTest vindo da sbx para o format-che |
 | 2026-11-30 23:53 | 17986-nb | Git | `work-employee` | `feat/SWPPCOR-3683_avaliacao-habilidades-lideranca` | merge: sbx na branch SWPPCOR-3683 (migração do líder renumerada para V0.0.33) |
 | 2026-12-01 14:12 | 17986-nb | Git | `work-employee` | `feat/SWPPCOR-3683_avaliacao-habilidades-lideranca` | merge: sbx na branch SWPPCOR-3683 |
+| 2026-12-03 10:21 | 17986-nb | Git | `work-profile` | `fix/SWPPCOR-3387_clique-gestor-sem-efeito` | fix: SWPPCOR-3387 - clique no gestor sem efeito, falha silenciosa da nota e bann |
