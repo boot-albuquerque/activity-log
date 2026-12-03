@@ -199176,3 +199176,4 @@
 | 2026-12-03 14:06 | 17986-nb | Git | `fix-3423-profile` | `fix/SWPPCOR-3423_digitacao-formacao` | fix: SWPPCOR-3423 - digitar depressa na formação acadêmica não perde letras |
 | 2026-12-03 14:09 | 17986-nb | Git | `fix-2853-profile` | `fix/SWPPCOR-2853_email-ao-voltar` | fix: SWPPCOR-2853 - voltar da ficha mantém o e-mail da busca no campo |
 | 2026-12-03 14:11 | 17986-nb | Git | `fix-3683-employee` | `fix/SWPPCOR-3683_lider-direto-pelo-tm` | fix: SWPPCOR-3683 - líder direto do organograma avalia habilidades |
+| 2026-12-03 14:38 | 17986-nb | Git | `fix-3387-employee` | `fix/SWPPCOR-3387_emails-duplicados` | fix: SWPPCOR-3387 - e-mail com dois registros não derruba a árvore |
