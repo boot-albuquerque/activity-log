@@ -199178,3 +199178,4 @@
 | 2026-12-03 14:11 | 17986-nb | Git | `fix-3683-employee` | `fix/SWPPCOR-3683_lider-direto-pelo-tm` | fix: SWPPCOR-3683 - líder direto do organograma avalia habilidades |
 | 2026-12-03 14:38 | 17986-nb | Git | `fix-3387-employee` | `fix/SWPPCOR-3387_emails-duplicados` | fix: SWPPCOR-3387 - e-mail com dois registros não derruba a árvore |
 | 2026-12-03 14:46 | 17986-nb | Git | `int-employee` | `fix/SWPPCOR-3386_sbx-integracao` | Merge commit '34a7018' into fix/SWPPCOR-3386_sbx-integracao |
+| 2026-12-03 14:47 | 17986-nb | Git | `int-profile` | `fix/SWPPCOR-3386_sbx-integracao` | Merge commit 'e167ad0' into fix/SWPPCOR-3386_sbx-integracao |
