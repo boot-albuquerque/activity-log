@@ -199186,3 +199186,4 @@
 | 2026-12-03 21:03 | 17986-nb | Git | `int-employee` | `fix/SWPPCOR-3386_sbx-integracao` | Merge commit 'aa4cf8e' into fix/SWPPCOR-3386_sbx-integracao |
 | 2026-12-04 13:07 | 17986-nb | Git | `fix-3683-tooltip` | `fix/SWPPCOR-3683_tooltip-notas` | fix: SWPPCOR-3683 - tags de nota usam o tooltip padrão |
 | 2026-12-04 14:19 | 17986-nb | Git | `fix-3386-pendencias` | `fix/SWPPCOR-3386_texto-breadcrumb-teste` | fix: SWPPCOR-3386 - subtítulo das habilidades não promete a tag IA |
+| 2026-12-04 14:19 | 17986-nb | Git | `fix-3386-pendencias` | `fix/SWPPCOR-3386_texto-breadcrumb-teste` | fix: SWPPCOR-3386 - breadcrumb no desenho das outras telas do TM |
