@@ -199193,3 +199193,4 @@
 | 2026-12-04 15:26 | 17986-nb | Git | `fix-3386-deps` | `fix/SWPPCOR-3386_dependencias-vulneraveis` | fix: SWPPCOR-3386 - atualiza as dependências com aviso do npm audit |
 | 2026-12-04 15:44 | 17986-nb | Git | `fix-3386-runner` | `fix/SWPPCOR-3386_testes-lentos-no-runner` | test: SWPPCOR-3386 - reduz o custo dos testes que estouravam no runner |
 | 2026-12-04 15:48 | 17986-nb | Git | `fix-3386-cache-textos` | `fix/SWPPCOR-3386_textos-versionados` | fix: SWPPCOR-3386 - textos publicados em endereço versionado |
+| 2026-12-04 19:30 | 17986-nb | Git | `fix-3386-figma` | `fix/SWPPCOR-3386_aderencia-figma` | fix: SWPPCOR-3386 - alinha gavetas, modal de idioma, abas, interesses, tag de no |
