@@ -199182,3 +199182,4 @@
 | 2026-12-03 15:20 | 17986-nb | Git | `fix-3683-pdi` | `fix/SWPPCOR-3683_nota-lider-pdi` | fix: SWPPCOR-3683 - atualizar a nota do líder não consulta coluna inexistente |
 | 2026-12-03 17:21 | 17986-nb | Git | `fix-3387-employee` | `fix/SWPPCOR-3387_emails-duplicados` | Merge remote-tracking branch 'origin/sbx' into fix/SWPPCOR-3387_emails-duplicado |
 | 2026-12-03 17:22 | 17986-nb | Git | `fix-2853-profile` | `fix/SWPPCOR-2853_email-ao-voltar` | Merge remote-tracking branch 'origin/sbx' into fix/SWPPCOR-2853_email-ao-voltar |
+| 2026-12-03 21:02 | 17986-nb | Git | `fix-3683-carga-employee` | `fix/SWPPCOR-3683_nota-lider-na-carga` | fix: SWPPCOR-3683 - a carga do PDI não apaga as notas e as datas |
