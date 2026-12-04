@@ -199194,3 +199194,4 @@
 | 2026-12-04 15:44 | 17986-nb | Git | `fix-3386-runner` | `fix/SWPPCOR-3386_testes-lentos-no-runner` | test: SWPPCOR-3386 - reduz o custo dos testes que estouravam no runner |
 | 2026-12-04 15:48 | 17986-nb | Git | `fix-3386-cache-textos` | `fix/SWPPCOR-3386_textos-versionados` | fix: SWPPCOR-3386 - textos publicados em endereço versionado |
 | 2026-12-04 19:30 | 17986-nb | Git | `fix-3386-figma` | `fix/SWPPCOR-3386_aderencia-figma` | fix: SWPPCOR-3386 - alinha gavetas, modal de idioma, abas, interesses, tag de no |
+| 2026-12-04 19:36 | 17986-nb | Git | `tm-front-3386` | `feature/SWPPCOR-3386_gaveta-cobre-header` | feat: SWPPCOR-3386 - cobre a barra do portal quando o profile abre um formulári |
