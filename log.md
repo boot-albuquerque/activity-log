@@ -199190,3 +199190,4 @@
 | 2026-12-04 14:19 | 17986-nb | Git | `fix-3386-pendencias` | `fix/SWPPCOR-3386_texto-breadcrumb-teste` | test: SWPPCOR-3386 - espera a lista chegar antes de contar as opções |
 | 2026-12-04 14:34 | 17986-nb | Git | `fix-3386-origem` | `fix/SWPPCOR-3386_tag-origem-conhecida` | fix: SWPPCOR-3386 - tag de origem só quando a origem é conhecida |
 | 2026-12-04 15:14 | 17986-nb | Git | `fix-3683-carga-employee` | `fix/SWPPCOR-3683_nota-lider-na-carga` | Merge remote-tracking branch 'origin/sbx' into fix/SWPPCOR-3683_nota-lider-na-ca |
+| 2026-12-04 15:26 | 17986-nb | Git | `fix-3386-deps` | `fix/SWPPCOR-3386_dependencias-vulneraveis` | fix: SWPPCOR-3386 - atualiza as dependências com aviso do npm audit |
