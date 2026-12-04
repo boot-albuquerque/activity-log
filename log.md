@@ -199184,3 +199184,4 @@
 | 2026-12-03 17:22 | 17986-nb | Git | `fix-2853-profile` | `fix/SWPPCOR-2853_email-ao-voltar` | Merge remote-tracking branch 'origin/sbx' into fix/SWPPCOR-2853_email-ao-voltar |
 | 2026-12-03 21:02 | 17986-nb | Git | `fix-3683-carga-employee` | `fix/SWPPCOR-3683_nota-lider-na-carga` | fix: SWPPCOR-3683 - a carga do PDI não apaga as notas e as datas |
 | 2026-12-03 21:03 | 17986-nb | Git | `int-employee` | `fix/SWPPCOR-3386_sbx-integracao` | Merge commit 'aa4cf8e' into fix/SWPPCOR-3386_sbx-integracao |
+| 2026-12-04 13:07 | 17986-nb | Git | `fix-3683-tooltip` | `fix/SWPPCOR-3683_tooltip-notas` | fix: SWPPCOR-3683 - tags de nota usam o tooltip padrão |
