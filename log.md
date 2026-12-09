@@ -199201,3 +199201,4 @@
 | 2026-12-09 13:30 | 17986-nb | Git | `feature_SWPPCOR-2037-bucket-policy-people-tm-files-prod` | `feature/SWPPCOR-2037-bucket-policy-people-tm-files-prod` | fix: SWPPCOR-2037 - troca a role descontinuada do runner pela gitlab-runner-exec |
 | 2026-12-09 13:30 | 17986-nb | Git | `fix_SWPPCOR-3386_production-s3-deploy-by-pipeline` | `fix/SWPPCOR-3386_production-s3-deploy-by-pipeline` | fix: SWPPCOR-3386 - mantem o lifecycle do bucket do profile em producao (lifecyc |
 | 2026-12-09 13:31 | 17986-nb | Git | `fix_SWPPCOR-3386_sandbox-profile-s3-runner-role` | `fix/SWPPCOR-3386_sandbox-profile-s3-runner-role` | fix: SWPPCOR-3386 - mantem o lifecycle do bucket do profile no sandbox (lifecycl |
+| 2026-12-09 13:38 | 17986-nb | Git | `fix_SWPPCOR-3386_production-s3-deploy-by-pipeline` | `fix/SWPPCOR-3386_production-s3-deploy-by-pipeline` | fix: SWPPCOR-3386 - lifecycle_rule general no bucket do profile (default nao e v |
