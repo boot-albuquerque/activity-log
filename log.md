@@ -199204,3 +199204,4 @@
 | 2026-12-09 13:38 | 17986-nb | Git | `fix_SWPPCOR-3386_production-s3-deploy-by-pipeline` | `fix/SWPPCOR-3386_production-s3-deploy-by-pipeline` | fix: SWPPCOR-3386 - lifecycle_rule general no bucket do profile (default nao e v |
 | 2026-12-09 13:40 | 17986-nb | Git | `fix_SWPPCOR-3386_sandbox-profile-s3-runner-role` | `fix/SWPPCOR-3386_sandbox-profile-s3-runner-role` | fix: SWPPCOR-3386 - lifecycle_rule general no bucket do profile (default nao e v |
 | 2026-12-09 13:45 | 17986-nb | Git | `fix_SWPPCOR-3386_production-s3-deploy-by-pipeline` | `fix/SWPPCOR-3386_production-s3-deploy-by-pipeline` | fix: SWPPCOR-3386 - replica as regras de lifecycle do bucket do profile com life |
+| 2026-12-09 13:46 | 17986-nb | Git | `fix_SWPPCOR-3386_sandbox-profile-s3-runner-role` | `fix/SWPPCOR-3386_sandbox-profile-s3-runner-role` | fix: SWPPCOR-3386 - replica as regras de lifecycle do bucket do profile com life |
