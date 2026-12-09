@@ -199199,3 +199199,4 @@
 | 2026-12-09 13:28 | 17986-nb | Git | `feature_SWPPCOR-2037-bucket-policy-people-tm-files-prod` | `feature/SWPPCOR-2037-bucket-policy-people-tm-files-prod` | fix: SWPPCOR-2037 - allowlist do deny-all com os nomes reais das roles de produc |
 | 2026-12-09 13:30 | 17986-nb | Git | `fix_SWPPCOR-2901_role-names-deny-policy-people-tm-files` | `fix/SWPPCOR-2901_role-names-deny-policy-people-tm-files` | fix: SWPPCOR-2901 - troca a role descontinuada do runner e libera o Atlantis no  |
 | 2026-12-09 13:30 | 17986-nb | Git | `feature_SWPPCOR-2037-bucket-policy-people-tm-files-prod` | `feature/SWPPCOR-2037-bucket-policy-people-tm-files-prod` | fix: SWPPCOR-2037 - troca a role descontinuada do runner pela gitlab-runner-exec |
+| 2026-12-09 13:30 | 17986-nb | Git | `fix_SWPPCOR-3386_production-s3-deploy-by-pipeline` | `fix/SWPPCOR-3386_production-s3-deploy-by-pipeline` | fix: SWPPCOR-3386 - mantem o lifecycle do bucket do profile em producao (lifecyc |
