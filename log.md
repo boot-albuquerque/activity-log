@@ -199206,3 +199206,4 @@
 | 2026-12-09 13:45 | 17986-nb | Git | `fix_SWPPCOR-3386_production-s3-deploy-by-pipeline` | `fix/SWPPCOR-3386_production-s3-deploy-by-pipeline` | fix: SWPPCOR-3386 - replica as regras de lifecycle do bucket do profile com life |
 | 2026-12-09 13:46 | 17986-nb | Git | `fix_SWPPCOR-3386_sandbox-profile-s3-runner-role` | `fix/SWPPCOR-3386_sandbox-profile-s3-runner-role` | fix: SWPPCOR-3386 - replica as regras de lifecycle do bucket do profile com life |
 | 2026-12-09 15:48 | 17986-nb | Git | `fix_SWPPCOR-2901_role-names-deny-policy-people-tm-files` | `fix/SWPPCOR-2901_sandbox-app-role-names` | fix: SWPPCOR-2901 - nomes app-* das roles na allowlist do bucket people-tm-files |
+| 2026-12-09 18:22 | 17986-nb | Git | `fix_SWPPCOR-2901_role-names-deny-policy-people-tm-files` | `fix/SWPPCOR-3386_frontend-bucket-prod-ci-role` | fix: SWPPCOR-3386 - role de CI do bucket people-tm-frontend (produção) |
