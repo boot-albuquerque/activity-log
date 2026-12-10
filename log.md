@@ -199208,3 +199208,4 @@
 | 2026-12-09 15:48 | 17986-nb | Git | `fix_SWPPCOR-2901_role-names-deny-policy-people-tm-files` | `fix/SWPPCOR-2901_sandbox-app-role-names` | fix: SWPPCOR-2901 - nomes app-* das roles na allowlist do bucket people-tm-files |
 | 2026-12-09 18:22 | 17986-nb | Git | `fix_SWPPCOR-2901_role-names-deny-policy-people-tm-files` | `fix/SWPPCOR-3386_frontend-bucket-prod-ci-role` | fix: SWPPCOR-3386 - role de CI do bucket people-tm-frontend (produção) |
 | 2026-12-09 18:24 | 17986-nb | Git | `fix_SWPPCOR-2901_role-names-deny-policy-people-tm-files` | `fix/SWPPCOR-3386_frontend-bucket-prod-ci-role` | fix: SWPPCOR-3386 - módulo do bucket people-tm-frontend (produção) na versão |
+| 2026-12-10 10:55 | 17986-nb | Git | `fix_SWPPCOR-2901_role-names-deny-policy-people-tm-files` | `fix/SWPPCOR-3386_frontend-bucket-prod-ci-role` | fix: SWPPCOR-3386 - bucket people-tm-frontend (produção) no módulo 24.02.11 |
