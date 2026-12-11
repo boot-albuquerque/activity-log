@@ -199213,3 +199213,4 @@
 | 2026-12-10 10:57 | 17986-nb | Git | `fix_SWPPCOR-2901_role-names-deny-policy-people-tm-files` | `fix/SWPPCOR-3386_frontend-bucket-prod-ci-role` | revert: SWPPCOR-3386 - volta o bucket people-tm-frontend (produção) ao módulo |
 | 2026-12-10 12:04 | 17986-nb | Git | `front-sync` | `chore/SWPPCOR-3386_sync-main-sbx` | chore: SWPPCOR-3386 - sincroniza main na sbx |
 | 2026-12-10 16:09 | 17986-nb | Git | `front-sync` | `fix/SWPPCOR-3386_sync-main-sbx-lastavd` | fix: SWPPCOR-3386 - sincroniza main na sbx e corrige o card last-avd |
+| 2026-12-11 11:05 | 17986-nb | Git | `employee-tenant-prod` | `fix/SWPPCOR-3386_origin-sync-tenant-prod` | fix: SWPPCOR-3386 - ORIGIN_SYNC_TENANT_ID de produção usa o tenant ifood do ga |
