@@ -199215,3 +199215,4 @@
 | 2026-12-10 16:09 | 17986-nb | Git | `front-sync` | `fix/SWPPCOR-3386_sync-main-sbx-lastavd` | fix: SWPPCOR-3386 - sincroniza main na sbx e corrige o card last-avd |
 | 2026-12-11 11:05 | 17986-nb | Git | `employee-tenant-prod` | `fix/SWPPCOR-3386_origin-sync-tenant-prod` | fix: SWPPCOR-3386 - ORIGIN_SYNC_TENANT_ID de produção usa o tenant ifood do ga |
 | 2026-12-11 15:53 | 17986-nb | Git | `employee-tenant-prod` | `fix/SWPPCOR-3386_origin-sync-tenant-prod` | fix: SWPPCOR-3386 - origin-sync desligado em produção (ORIGIN_SYNC_TENANT_ID e |
+| 2026-12-14 09:53 | 17986-nb | Git | `employee-mesh` | `fix/SWPPCOR-3386_mesh-apps-methods` | fix: SWPPCOR-3386 - restaura methods na regra de apps do mesh de produção |
