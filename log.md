@@ -199218,3 +199218,4 @@
 | 2026-12-14 09:53 | 17986-nb | Git | `employee-mesh` | `fix/SWPPCOR-3386_mesh-apps-methods` | fix: SWPPCOR-3386 - restaura methods na regra de apps do mesh de produção |
 | 2026-12-14 10:32 | 17986-nb | Git | `gateway-employee-mesh` | `fix/SWPPCOR-3386_employee-uri-mesh` | fix: SWPPCOR-3386 - gateway chama o employee pelo endereço do mesh em produçã |
 | 2026-12-14 11:12 | 17986-nb | Git | `employee-3427` | `feat/SWPPCOR-3427_nivel-formacao` | feat: SWPPCOR-3427 - add the education level of an academic entry |
+| 2026-12-14 11:12 | 17986-nb | Git | `profile-3427` | `feat/SWPPCOR-3427_nivel-formacao` | feat: SWPPCOR-3427 - campo Nível de Formação na Formação Acadêmica |
