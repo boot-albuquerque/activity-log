@@ -199227,3 +199227,4 @@
 | 2026-12-14 12:58 | 17986-nb | Git | `profile-4020` | `feat/SWPPCOR-4020_tipo-entregas-reconhecimentos` | Merge remote-tracking branch 'origin/sbx' into feat/SWPPCOR-4020_tipo-entregas-r |
 | 2026-12-14 13:19 | 17986-nb | Git | `employee-4020` | `feat/SWPPCOR-4020_tipo-entregas-reconhecimentos` | Merge remote-tracking branch 'origin/sbx' into feat/SWPPCOR-4020_tipo-entregas-r |
 | 2026-12-14 14:23 | 17986-nb | Git | `employee-3427` | `chore/SWPPCOR-3427_sync-main-sbx` | merge: SWPPCOR-3427 - main na sbx antes da promoção para produção |
+| 2026-12-14 15:27 | 17986-nb | Git | `sync-wt` | `chore/SWPPCOR-4020_sync-main-sbx` | merge: SWPPCOR-4020 - main na sbx antes da promoção para produção |
