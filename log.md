@@ -199223,3 +199223,4 @@
 | 2026-12-14 12:20 | 17986-nb | Git | `profile-4020` | `feat/SWPPCOR-4020_tipo-entregas-reconhecimentos` | feat: SWPPCOR-4020 - campo Tipo em Principais Entregas e Reconhecimentos |
 | 2026-12-14 12:49 | 17986-nb | Git | `profile-3427` | `chore/SWPPCOR-3427_sync-main-sbx` | merge: SWPPCOR-3427 - main na sbx antes da promoção para produção |
 | 2026-12-14 12:52 | 17986-nb | Git | `employee-4020` | `feat/SWPPCOR-4020_tipo-entregas-reconhecimentos` | feat: SWPPCOR-4020 - add the kind of a delivery |
+| 2026-12-14 12:55 | 17986-nb | Git | `employee-4020` | `feat/SWPPCOR-4020_tipo-entregas-reconhecimentos` | chore: SWPPCOR-4020 - ignore the fake token of StructuredLogFormatTest at its ne |
