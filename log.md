@@ -199220,3 +199220,4 @@
 | 2026-12-14 11:12 | 17986-nb | Git | `employee-3427` | `feat/SWPPCOR-3427_nivel-formacao` | feat: SWPPCOR-3427 - add the education level of an academic entry |
 | 2026-12-14 11:12 | 17986-nb | Git | `profile-3427` | `feat/SWPPCOR-3427_nivel-formacao` | feat: SWPPCOR-3427 - campo Nível de Formação na Formação Acadêmica |
 | 2026-12-14 11:43 | 17986-nb | Git | `employee-3427` | `feat/SWPPCOR-3427_nivel-formacao` | merge: main na branch SWPPCOR-3427 (V0.0.40 já aplicada no banco sbx) |
+| 2026-12-14 12:20 | 17986-nb | Git | `profile-4020` | `feat/SWPPCOR-4020_tipo-entregas-reconhecimentos` | feat: SWPPCOR-4020 - campo Tipo em Principais Entregas e Reconhecimentos |
