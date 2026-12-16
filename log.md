@@ -199229,3 +199229,4 @@
 | 2026-12-14 14:23 | 17986-nb | Git | `employee-3427` | `chore/SWPPCOR-3427_sync-main-sbx` | merge: SWPPCOR-3427 - main na sbx antes da promoção para produção |
 | 2026-12-14 15:27 | 17986-nb | Git | `sync-wt` | `chore/SWPPCOR-4020_sync-main-sbx` | merge: SWPPCOR-4020 - main na sbx antes da promoção para produção |
 | 2026-12-15 13:43 | 17986-nb | Git | `people-tm-profile` | `feat/SWPPCOR-4216_linkedin-icone-sempre-visivel` | feat: SWPPCOR-4216 - ícone do LinkedIn sempre visível na ficha |
+| 2026-12-16 17:19 | 17986-nb | Git | `tm-backend-sec-909235` | `feature/SEC-909235_origin-sync-api-key` | fix: SEC-909235 - exigir X-API-KEY em /public/origin-sync/** |
