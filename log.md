@@ -199231,3 +199231,4 @@
 | 2026-12-15 13:43 | 17986-nb | Git | `people-tm-profile` | `feat/SWPPCOR-4216_linkedin-icone-sempre-visivel` | feat: SWPPCOR-4216 - ícone do LinkedIn sempre visível na ficha |
 | 2026-12-16 17:19 | 17986-nb | Git | `tm-backend-sec-909235` | `feature/SEC-909235_origin-sync-api-key` | fix: SEC-909235 - exigir X-API-KEY em /public/origin-sync/** |
 | 2026-12-16 17:31 | 17986-nb | Git | `employee-sec-909235` | `fix/SEC-909235_origin-sync-tm-api-key` | fix: SEC-909235 - enviar X-API-KEY ao origin-sync do ifood-tm-backend |
+| 2026-12-16 17:39 | 17986-nb | Git | `tm-backend-sec-909235` | `feature/SEC-909235_origin-sync-api-key` | fix: SEC-909235 - remover wildcard de security.rules.users no values-dev |
