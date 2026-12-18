@@ -199233,3 +199233,4 @@
 | 2026-12-16 17:31 | 17986-nb | Git | `employee-sec-909235` | `fix/SEC-909235_origin-sync-tm-api-key` | fix: SEC-909235 - enviar X-API-KEY ao origin-sync do ifood-tm-backend |
 | 2026-12-16 17:39 | 17986-nb | Git | `tm-backend-sec-909235` | `feature/SEC-909235_origin-sync-api-key` | fix: SEC-909235 - remover wildcard de security.rules.users no values-dev |
 | 2026-12-17 11:35 | 17986-nb | Git | `employee-sec-909235` | `fix/SEC-909235_origin-sync-tm-api-key` | fix: SEC-909235 - regras de mesh do values-dev sem wildcard e sem item vazio |
+| 2026-12-18 15:51 | 17986-nb | Git | `gateway-sec-909235` | `fix/SEC-909235_gateway-employee-mesh-sbx` | fix: SEC-909235 - gateway chama o employee pelo endereço do mesh na sandbox |
