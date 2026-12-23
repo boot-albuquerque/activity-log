@@ -199236,3 +199236,4 @@
 | 2026-12-18 15:51 | 17986-nb | Git | `gateway-sec-909235` | `fix/SEC-909235_gateway-employee-mesh-sbx` | fix: SEC-909235 - gateway chama o employee pelo endereço do mesh na sandbox |
 | 2026-12-18 15:57 | 17986-nb | Git | `gateway-sec-909235` | `fix/SEC-909235_gateway-employee-mesh-sbx` | fix: SEC-909235 - regras de mesh do values-dev do gateway sem curinga |
 | 2026-12-18 17:03 | 17986-nb | Git | `employee-sec-909235` | `fix/SEC-909235_origin-sync-tm-api-key` | fix: SEC-909235 - origin-sync da sandbox chama o tm-backend pelo service do clus |
+| 2026-12-23 17:23 | 17986-nb | Git | `tm-backend-sec-909235` | `feature/SEC-909235_origin-sync-api-key` | chore: SEC-909235 - atualiza a branch com a main |
