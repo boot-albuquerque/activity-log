@@ -199238,3 +199238,4 @@
 | 2026-12-18 17:03 | 17986-nb | Git | `employee-sec-909235` | `fix/SEC-909235_origin-sync-tm-api-key` | fix: SEC-909235 - origin-sync da sandbox chama o tm-backend pelo service do clus |
 | 2026-12-23 17:23 | 17986-nb | Git | `tm-backend-sec-909235` | `feature/SEC-909235_origin-sync-api-key` | chore: SEC-909235 - atualiza a branch com a main |
 | 2026-12-23 23:40 | 17986-nb | Git | `people-wl-config` | `fix/SEC-907958_config-mascara-segredos` | fix: SEC-907958 - config nao devolve segredo e so ADMIN altera |
+| 2026-12-23 23:43 | 17986-nb | Git | `people-wl-config` | `fix/SEC-907958_config-mascara-segredos` | fix: SEC-907958 - mascara cobre listas e subarvore secreta; PUT recusa mascara s |
