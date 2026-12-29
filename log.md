@@ -199242,3 +199242,4 @@
 | 2026-12-23 23:46 | 17986-nb | Git | `people-wl-config` | `fix/SEC-907958_config-mascara-segredos` | fix: SEC-907958 - restauracao de mascara confere a entrada da lista e mascara nu |
 | 2026-12-23 23:48 | 17986-nb | Git | `people-wl-config` | `fix/SEC-907958_config-mascara-segredos` | fix: SEC-907958 - identidade da entrada de lista comparada por inteiro |
 | 2026-12-23 23:50 | 17986-nb | Git | `people-wl-config` | `fix/SEC-907958_config-mascara-segredos` | fix: SEC-907958 - identidade da entrada confere folha a folha |
+| 2026-12-29 09:52 | 17986-nb | Git | `people-wl-config` | `fix/SEC-907958_config-mascara-segredos` | fix: SEC-907958 - lista os apps autorizados na sbx e remove llms-full.txt reprov |
