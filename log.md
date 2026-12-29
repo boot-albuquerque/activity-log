@@ -199244,3 +199244,4 @@
 | 2026-12-23 23:50 | 17986-nb | Git | `people-wl-config` | `fix/SEC-907958_config-mascara-segredos` | fix: SEC-907958 - identidade da entrada confere folha a folha |
 | 2026-12-29 09:52 | 17986-nb | Git | `people-wl-config` | `fix/SEC-907958_config-mascara-segredos` | fix: SEC-907958 - lista os apps autorizados na sbx e remove llms-full.txt reprov |
 | 2026-12-29 10:03 | 17986-nb | Git | `employee-sec-909235` | `fix/SEC-909235_origin-sync-tm-api-key` | chore: SEC-909235 - merge da main |
+| 2026-12-29 10:50 | 17986-nb | Git | `gateway-sec-907958` | `fix/SEC-907958_gateway-config-mesh` | fix: SEC-907958 - gateway chama o config pelo endereço do mesh |
